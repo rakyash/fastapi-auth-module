@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables (contains SECRET_KEY - never commit!)
+.env
+
+# Local SQLite database
+*.db
+auth.db
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
